@@ -1,0 +1,235 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f6f1eb;
+    color: #222222;
+    min-height: 100vh;
+}
+
+.enquiry-layout {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 52px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 44px;
+}
+
+.program-overview {
+    flex: 1;
+}
+
+.campus-tag {
+    display: inline-block;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #a61751;
+    background-color: #f2dfe7;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+}
+
+.program-overview h1 {
+    font-size: 2.15rem;
+    line-height: 1.55;
+    color: #1c1c1c;
+    margin-bottom: 24px;
+}
+
+.badge-highlight {
+    display: inline-block;
+    background-color: #a61751;
+    color: #ffffff;
+    padding: 3px 12px;
+    border-radius: 6px;
+}
+
+.highlights-list {
+    list-style: none;
+    margin-bottom: 28px;
+}
+
+.highlights-list li {
+    position: relative;
+    padding-left: 26px;
+    line-height: 2.1;
+    font-size: 1.02rem;
+    color: #333333;
+}
+
+.highlights-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #a61751;
+    font-weight: 700;
+}
+
+.cta-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.intake-note {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #222222;
+}
+
+.brochure-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #e69f86;
+    color: #1f1f1f;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 25px;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.brochure-btn:hover {
+    background-color: #dc8e72;
+    transform: translateY(-1px);
+}
+
+.enquiry-panel {
+    width: 100%;
+    max-width: 380px;
+    padding: 28px 24px;
+    background-color: #ffffff;
+    border: 1px solid #e4ddd6;
+    border-top: 4px solid #a61751;
+    border-radius: 12px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.06);
+}
+
+.panel-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.panel-header h2 {
+    font-size: 1.3rem;
+    color: #1f1f1f;
+    margin-bottom: 4px;
+}
+
+.panel-header p {
+    font-size: 0.85rem;
+    color: #666666;
+}
+
+.enquiry-form input,
+.enquiry-form select {
+    width: 100%;
+    height: 40px;
+    padding: 8px 12px;
+    margin-bottom: 12px;
+    border: 1px solid #d5d0ca;
+    border-radius: 6px;
+    background-color: #ffffff;
+    font-size: 0.92rem;
+}
+
+.enquiry-form input:focus,
+.enquiry-form select:focus {
+    outline: none;
+    border-color: #a61751;
+}
+
+.location-row {
+    display: flex;
+    gap: 10px;
+}
+
+.location-row select {
+    flex: 1;
+}
+
+.captcha-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 6px 0 14px;
+}
+
+.captcha-code {
+    font-weight: 700;
+    letter-spacing: 2px;
+    background-color: #f3efea;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px dashed #c4bcb3;
+}
+
+.captcha-refresh {
+    cursor: pointer;
+    user-select: none;
+}
+
+.captcha-row input {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.consent-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 0.78rem;
+    line-height: 1.45;
+    color: #444444;
+    margin-bottom: 18px;
+}
+
+.consent-row input {
+    width: auto;
+    height: auto;
+    margin-top: 3px;
+    margin-bottom: 0;
+}
+
+.submit-btn {
+    width: 100%;
+    height: 44px;
+    background-color: #a61751;
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    font-size: 0.98rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #881141;
+}
+
+@media (max-width: 820px) {
+    .enquiry-layout {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .enquiry-panel {
+        max-width: 440px;
+    }
+
+    .location-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}

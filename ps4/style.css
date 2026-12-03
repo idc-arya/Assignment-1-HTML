@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4cd38;
+    overflow: hidden;
+}
+
+.arena {
+    width: 100%;
+    max-width: 800px;
+    height: 580px;
+    position: relative;
+}
+
+.ball {
+    width: 135px;
+    height: 135px;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    box-shadow: 0 12px 22px rgba(0, 0, 0, 0.15);
+}
+
+.ball-left {
+    left: 16%;
+    background-color: #084c5c;
+    animation: bounceDown 2.3s ease-in-out infinite alternate;
+}
+
+.ball-right {
+    right: 16%;
+    background-color: #412352;
+    animation: bounceUp 2.3s ease-in-out infinite alternate;
+}
+
+@keyframes bounceDown {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(400px);
+    }
+}
+
+@keyframes bounceUp {
+    0% {
+        transform: translateY(400px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .ball {
+        width: 96px;
+        height: 96px;
+    }
+
+    .ball-left {
+        left: 10%;
+    }
+
+    .ball-right {
+        right: 10%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ball {
+        animation: none;
+    }
+}
